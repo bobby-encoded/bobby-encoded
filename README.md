@@ -1,6 +1,6 @@
 ### Hi, I'm Bobby 👋
 
-I build **production AI agents** and teach how to do it in **Python and C#**, side by side.
+I'm learning to build **AI agents** and teaching what I learn, in **Python and C#**, side by side.
 
 Most agent tutorials stop at the demo. Here we go further, into what makes an agent safe to deploy:
 
@@ -15,7 +15,7 @@ I've spent about 18 years building enterprise software, and I ship iOS, Android 
 ---
 
 #### 🎓 The course
-**Production AI Agents in Python and C#** *(in progress)*
+**Building AI Agents in Python and C#** *(in progress)*
 <!-- TODO: Udemy link once published -->
 
 #### ✍️ Blog and X
